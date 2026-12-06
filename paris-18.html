@@ -19,7 +19,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Locksmith",
 "name":"Serrurier de la Maison",
-"legalName":"SOS Dépannage Services",
+"legalName":"OUERD Juba",
 "url":"https://serrurierdelamaison.fr/paris-18.html",
 "telephone":"+33756933530",
 "email":"serrurierdelamaison@gmail.com",
@@ -35,8 +35,9 @@
 "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
 "opens":"00:00","closes":"23:59"},
 "makesOffer":[
-{"@type":"Offer","name":"Ouverture de porte claquée","priceCurrency":"EUR","price":"79"},
-{"@type":"Offer","name":"Ouverture de porte fermée à clé","priceCurrency":"EUR","price":"99"}]}
+{"@type":"Offer","name":"Ouverture de porte","priceCurrency":"EUR","price":"79"},
+{"@type":"Offer","name":"Remplacement de cylindre","priceCurrency":"EUR","price":"89"},
+{"@type":"Offer","name":"Remplacement de serrure","priceCurrency":"EUR","price":"99"}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,7 +55,8 @@
   --e1:8px; --e2:14px; --e3:22px; --e4:32px; --e5:48px; --e6:68px;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-html{-webkit-text-size-adjust:100%;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 body{
   background:var(--blanc); color:var(--encre);
   font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
@@ -128,8 +130,9 @@ section + section{padding-top:0;}
 /* ---------- BOUTONS ---------- */
 .appel{display:block;margin-top:var(--e3);text-decoration:none;
   background:var(--orange);color:#fff;padding:15px 20px 17px;text-align:center;
-  border-radius:var(--r);box-shadow:var(--o2);}
+  border-radius:var(--r);box-shadow:var(--o2);transition:background .15s ease,transform .1s ease;}
 .appel:hover{background:var(--orange-f);}
+.appel:active{transform:translateY(1px);}
 .appel .quoi{display:block;font-size:12px;font-weight:700;letter-spacing:.11em;
   text-transform:uppercase;color:#FBE2CC;}
 .appel .num{display:block;margin-top:3px;font-size:clamp(27px,7vw,34px);
@@ -140,7 +143,7 @@ section + section{padding-top:0;}
 .wa,.ml-btn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:9px;
   text-decoration:none;border:1.5px solid var(--gris);background:var(--blanc);
   color:var(--encre-d);padding:13px 18px;font-weight:700;font-size:14.5px;
-  border-radius:var(--r);}
+  border-radius:var(--r);transition:border-color .15s,color .15s;}
 .wa:hover,.ml-btn:hover{border-color:var(--bleu);color:var(--bleu);}
 .gages{margin-top:var(--e3);display:flex;flex-wrap:wrap;gap:8px;}
 .gages span{font-size:13px;font-weight:600;color:var(--bleu-f);
@@ -196,8 +199,8 @@ section + section{padding-top:0;}
 .cartes{display:grid;grid-template-columns:1fr;gap:16px;margin-top:var(--e3);}
 .carte{background:var(--blanc);border:1px solid var(--gris);border-radius:var(--r);
   box-shadow:var(--o1);overflow:hidden;text-decoration:none;color:inherit;display:block;
-  padding:20px;}
-.carte:hover{box-shadow:var(--o2);}
+  padding:20px;transition:box-shadow .18s ease,transform .18s ease;}
+.carte:hover{box-shadow:var(--o2);transform:translateY(-2px);}
 .carte .ico{color:var(--bleu);margin-bottom:11px;}
 .carte h3{font-size:19px;font-weight:800;letter-spacing:-.018em;color:var(--encre);}
 .carte p{margin-top:6px;font-size:15.5px;color:var(--encre-d);max-width:none;}
@@ -398,9 +401,7 @@ ul.puces li strong{color:var(--encre);font-weight:700;}
 /* ---------- PIED ---------- */
 footer{background:var(--encre);color:#A9B6C2;padding-block:var(--e5) var(--e4);font-size:15px;}
 .pied-cols{display:flex;flex-wrap:wrap;gap:var(--e4);}
-.pied-col{flex:1 1 140px;}
-.pied-col:first-child{flex-basis:100%;}
-@media (min-width:760px){.pied-col:first-child{flex-basis:190px;}}
+.pied-col{flex:1 1 190px;}
 .pied-col .t{font-size:12px;letter-spacing:.09em;text-transform:uppercase;
   font-weight:700;color:#fff;margin-bottom:11px;}
 .pied-col ul{list-style:none;}
@@ -554,6 +555,10 @@ footer{background:var(--encre);color:#A9B6C2;padding-block:var(--e5) var(--e4);f
           <li><a href="mentions-legales.html">Mentions légales</a></li>
         </ul>
       </div>
+    </div>
+    <div class="pied-arr">
+      <div class="t">Serrurier par arrondissement</div>
+      <a href="paris-1.html">Paris 1er</a> <a href="paris-2.html">Paris 2e</a> <a href="paris-3.html">Paris 3e</a> <a href="paris-4.html">Paris 4e</a> <a href="paris-5.html">Paris 5e</a> <a href="paris-6.html">Paris 6e</a> <a href="paris-7.html">Paris 7e</a> <a href="paris-8.html">Paris 8e</a> <a href="paris-9.html">Paris 9e</a> <a href="paris-10.html">Paris 10e</a> <a href="paris-11.html">Paris 11e</a> <a href="paris-12.html">Paris 12e</a> <a href="paris-13.html">Paris 13e</a> <a href="paris-14.html">Paris 14e</a> <a href="paris-15.html">Paris 15e</a> <a href="paris-16.html">Paris 16e</a> <a href="paris-17.html">Paris 17e</a> <a href="paris-18.html">Paris 18e</a> <a href="paris-19.html">Paris 19e</a> <a href="paris-20.html">Paris 20e</a>
     </div>
     <div class="pied-bas">
       <span>Serrurier de la Maison — Paris et Île-de-France</span>
