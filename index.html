@@ -284,10 +284,10 @@ section + section{padding-top:0;}
 
 /* ---------- PHOTOS ---------- */
 .photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:var(--e3);}
-.photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--gris-c);}
+.photos img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;background:var(--gris-c);}
 .photos figure{background:var(--blanc);border:1px solid var(--gris);
   border-radius:var(--r);box-shadow:var(--o1);overflow:hidden;}
-.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.photos img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;}
 .photos figcaption{padding:10px 14px;font-size:13.5px;color:var(--encre-d);}
 @media (min-width:880px){.photos{grid-template-columns:repeat(3,1fr);}}
 .photo-large{border:1px solid var(--gris);border-radius:var(--r);
@@ -682,7 +682,7 @@ function envoiRappel(f){
   <div class="wrap-large">
     <p class="kicker">En images</p>
     <h2>Nos interventions</h2>
-    <div class="photos"><figure><img src="photos/serrure-mottura.jpg" alt="Serrure en applique Mottura 3 points posée sur une porte" width="800" height="600" loading="lazy" decoding="async"><figcaption>Serrure Mottura 3 points posée</figcaption></figure><figure><img src="photos/cylindre-pose.jpg" alt="Cylindre de sécurité et poignée posés sur une porte" width="800" height="600" loading="lazy" decoding="async"><figcaption>Cylindre de sécurité posé</figcaption></figure><figure><img src="photos/serrure-demontee.jpg" alt="Serrure en applique démontée pour réparation" width="800" height="600" loading="lazy" decoding="async"><figcaption>Réparation d'une serrure en applique</figcaption></figure><figure><img src="photos/serrure-applique.jpg" alt="Serrure en applique 3 points avec poignée et verrou" width="800" height="600" loading="lazy" decoding="async"><figcaption>Serrure 3 points en place</figcaption></figure><figure><img src="photos/decoupe-disqueuse.jpg" alt="Découpe à la disqueuse lors d'une intervention" width="800" height="600" loading="lazy" decoding="async"><figcaption>Découpe sur une porte métallique</figcaption></figure><figure><img src="photos/outillage.jpg" alt="Outillage du serrurier sur le lieu d'intervention" width="800" height="600" loading="lazy" decoding="async"><figcaption>Notre outillage sur place</figcaption></figure></div>
+    <div class="photos"><figure><img src="photos/serrure-mottura.jpg" alt="Serrure en applique Mottura 3 points posée sur une porte" loading="lazy" decoding="async"><figcaption>Serrure Mottura 3 points posée</figcaption></figure><figure><img src="photos/cylindre-pose.jpg" alt="Cylindre de sécurité et poignée posés sur une porte" loading="lazy" decoding="async"><figcaption>Cylindre de sécurité posé</figcaption></figure><figure><img src="photos/serrure-demontee.jpg" alt="Serrure en applique démontée pour réparation" loading="lazy" decoding="async"><figcaption>Réparation d'une serrure en applique</figcaption></figure><figure><img src="photos/serrure-applique.jpg" alt="Serrure en applique 3 points avec poignée et verrou" loading="lazy" decoding="async"><figcaption>Serrure 3 points en place</figcaption></figure><figure><img src="photos/decoupe-disqueuse.jpg" alt="Découpe à la disqueuse lors d'une intervention" loading="lazy" decoding="async"><figcaption>Découpe sur une porte métallique</figcaption></figure><figure><img src="photos/outillage.jpg" alt="Outillage du serrurier sur le lieu d'intervention" loading="lazy" decoding="async"><figcaption>Notre outillage sur place</figcaption></figure></div>
   </div>
 </div>
 
